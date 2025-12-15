@@ -1,0 +1,13 @@
+# Build output
+build/
+
+# CEF binary archive (too large for git)
+*.tar.bz2
+
+# IDE files
+.vs/
+.vscode/
+*.user
+
+# Cache
+cache/
